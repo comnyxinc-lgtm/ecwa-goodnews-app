@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "291757776253",
+    "project_id": "ecwa-goodnews-bauchi",
+    "storage_bucket": "ecwa-goodnews-bauchi.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:291757776253:android:7b22dbb18674a2aebfc014",
+        "android_client_info": {
+          "package_name": "ECWA.Goodnews.Bauchi.YearPlanner"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCdk2He7iURyZ6TyA9CHsJFpZEvhSXNPQ4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
